@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "[![Actions Status](https://github.com/taorkon/frontend-project-44/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/taorkon/frontend-project-44/actions)",
   "homepage": "https://github.com/taorkon/frontend-project-44#readme",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/taorkon/frontend-project-44/issues"
   },
@@ -19,5 +20,8 @@
   },
   "bin": {
     "brain-games": "bin/brain-games.js"
+  },
+  "dependencies": {
+    "readline-sync": "^1.4.10"
   }
 }
