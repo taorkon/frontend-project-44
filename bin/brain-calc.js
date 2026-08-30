@@ -1,1 +1,4 @@
-import readlineSync from 'readline-sync'
+#!/usr/bin/env node
+import launchGame from '../src/index.js';
+
+launchGame('brain-calc');

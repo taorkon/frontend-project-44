@@ -1,10 +1,4 @@
 #!/usr/bin/env node
-import { printName } from "../src/cli.js";
+import launchGame from '../src/index.js';
 
-const sayHi = () => {
-    console.log("Welcome to the Brain Games!")
-    printName();
-}
-
-export default {sayHi};
-
+launchGame('brain-games');
