@@ -1,5 +1,10 @@
 #!/usr/bin/env node
 import { printName } from "../src/cli.js";
 
-console.log("Welcome to the Brain Games!")
-printName();
+const sayHi = () => {
+    console.log("Welcome to the Brain Games!")
+    printName();
+}
+
+export default {sayHi};
+
